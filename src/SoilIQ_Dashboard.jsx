@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect,  } from "react";
 
 // ─── EMBEDDED RANDOM FOREST MODEL (exported from scikit-learn) ───────────────
 // 200 trees trained on 62-row Golden Set dataset · R² = 86.95%
